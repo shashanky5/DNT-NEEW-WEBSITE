@@ -196,12 +196,13 @@ h4, h5, h6 { font-family: 'Outfit', sans-serif; line-height: 1.3; }
 #main-nav.light-page .nav-services-btn:hover { color: var(--blue); }
 
 .nav-services-btn svg { transition: transform .2s; }
-.nav-services-wrap:hover .nav-services-btn svg { transform: rotate(180deg); }
+.nav-services-wrap:hover .nav-services-btn svg,
+.nav-services-wrap.pinned .nav-services-btn svg { transform: rotate(180deg); }
 
 .services-dropdown {
   display: none;
   position: absolute;
-  top: calc(100% + .5rem);
+  top: 100%;
   left: 50%;
   transform: translateX(-50%);
   width: 700px;
@@ -211,8 +212,18 @@ h4, h5, h6 { font-family: 'Outfit', sans-serif; line-height: 1.3; }
   border: 1px solid var(--border);
   overflow: hidden;
   z-index: 200;
+  /* Invisible bridge above dropdown covers the gap so hover doesn't break */
 }
-.nav-services-wrap:hover .services-dropdown { display: block; }
+.services-dropdown::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: 0; right: 0;
+  height: 12px;
+  background: transparent;
+}
+.nav-services-wrap:hover .services-dropdown,
+.nav-services-wrap.pinned .services-dropdown { display: block; }
 
 .services-dropdown-grid {
   display: grid;
@@ -544,29 +555,211 @@ h4, h5, h6 { font-family: 'Outfit', sans-serif; line-height: 1.3; }
 @media (min-width: 768px) { .grid-half { grid-template-columns: repeat(2, 1fr); } }
 
 /* =============================================
-   PAGE HERO (inner pages)
+   PAGE HERO (inner pages) — Northern Lights Edition
    ============================================= */
+
+/* --- Keyframe Animations --- */
+@keyframes aurora-drift {
+  0%   { transform: translate(0, 0)    scale(1)    rotate(0deg); opacity: .55; }
+  33%  { transform: translate(40px, -30px) scale(1.1) rotate(8deg);  opacity: .7; }
+  66%  { transform: translate(-20px, 20px) scale(.95) rotate(-5deg); opacity: .5; }
+  100% { transform: translate(0, 0)    scale(1)    rotate(0deg); opacity: .55; }
+}
+@keyframes aurora-drift-2 {
+  0%   { transform: translate(0, 0)    scale(1)    rotate(0deg);  opacity: .4; }
+  40%  { transform: translate(-60px, 30px) scale(1.15) rotate(-10deg); opacity: .6; }
+  80%  { transform: translate(30px, -20px) scale(.9)  rotate(6deg);  opacity: .35; }
+  100% { transform: translate(0, 0)    scale(1)    rotate(0deg);  opacity: .4; }
+}
+@keyframes silk-shimmer {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes float-particle {
+  0%   { transform: translateY(0) translateX(0); opacity: 0; }
+  20%  { opacity: .8; }
+  80%  { opacity: .4; }
+  100% { transform: translateY(-120px) translateX(30px); opacity: 0; }
+}
+@keyframes hero-text-in {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Base Page Hero --- */
 .page-hero {
   padding-top: 8rem;
-  padding-bottom: 4rem;
-  background: var(--navy);
+  padding-bottom: 5rem;
   position: relative;
   overflow: hidden;
+  isolation: isolate;
 }
-.page-hero::before {
+
+/* Aurora orbs */
+.page-hero::before,
+.page-hero::after {
   content: '';
   position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, var(--navy) 60%, #1a3a7a);
-  opacity: .9;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
 }
-.page-hero-content { position: relative; z-index: 2; }
+
+/* Silk gradient overlay (top layer) */
+.page-hero .silk-overlay {
+  position: absolute;
+  inset: 0;
+  background-size: 300% 300%;
+  animation: silk-shimmer 8s ease infinite;
+  opacity: .18;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Particles canvas wrapper */
+.page-hero .aurora-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.page-hero .aurora-particles span {
+  position: absolute;
+  bottom: 0;
+  width: 3px; height: 3px;
+  border-radius: 50%;
+  animation: float-particle linear infinite;
+  opacity: 0;
+}
+
+/* Content sits above all effects */
+.page-hero-content {
+  position: relative;
+  z-index: 3;
+  animation: hero-text-in .7s ease both;
+}
+
+/* -----------------------------------------------
+   GOLD VARIANT — Statutory & Compliance
+   Gold aurora + deep navy background
+   ----------------------------------------------- */
+.page-hero.hero-gold {
+  background: linear-gradient(160deg, #0a1628 0%, #0D1B3E 50%, #1a1200 100%);
+}
+.page-hero.hero-gold::before {
+  width: 580px; height: 580px;
+  top: -140px; left: -120px;
+  background: radial-gradient(circle, rgba(245,158,11,.55) 0%, rgba(217,119,6,.3) 40%, transparent 70%);
+  animation: aurora-drift 12s ease-in-out infinite;
+}
+.page-hero.hero-gold::after {
+  width: 400px; height: 400px;
+  bottom: -80px; right: 10%;
+  background: radial-gradient(circle, rgba(245,158,11,.35) 0%, rgba(180,80,0,.2) 45%, transparent 70%);
+  animation: aurora-drift-2 16s ease-in-out infinite;
+}
+.page-hero.hero-gold .silk-overlay {
+  background: linear-gradient(270deg, rgba(245,158,11,.0), rgba(253,186,116,.12), rgba(245,158,11,.0), rgba(253,230,138,.1));
+}
+.page-hero.hero-gold .aurora-particles span { background: rgba(245,158,11,.8); }
+.page-hero.hero-gold .overline { color: #FCD34D; }
+
+/* -----------------------------------------------
+   BLUE VARIANT — Digital Marketing
+   Blue/cyan aurora + deep navy background
+   ----------------------------------------------- */
+.page-hero.hero-blue {
+  background: linear-gradient(160deg, #060f24 0%, #0D1B3E 45%, #001040 100%);
+}
+.page-hero.hero-blue::before {
+  width: 600px; height: 600px;
+  top: -160px; right: -100px;
+  background: radial-gradient(circle, rgba(37,99,235,.6) 0%, rgba(56,189,248,.3) 40%, transparent 70%);
+  animation: aurora-drift 14s ease-in-out infinite;
+}
+.page-hero.hero-blue::after {
+  width: 380px; height: 380px;
+  bottom: -60px; left: 8%;
+  background: radial-gradient(circle, rgba(99,102,241,.45) 0%, rgba(37,99,235,.2) 45%, transparent 70%);
+  animation: aurora-drift-2 18s ease-in-out infinite;
+}
+.page-hero.hero-blue .silk-overlay {
+  background: linear-gradient(270deg, rgba(37,99,235,.0), rgba(56,189,248,.1), rgba(37,99,235,.0), rgba(147,197,253,.08));
+}
+.page-hero.hero-blue .aurora-particles span { background: rgba(56,189,248,.85); }
+.page-hero.hero-blue .overline { color: #7DD3FC; }
+
+/* -----------------------------------------------
+   GREEN VARIANT — IT & Technology
+   Emerald/teal aurora + deep dark background
+   ----------------------------------------------- */
+.page-hero.hero-green {
+  background: linear-gradient(160deg, #071611 0%, #0D1B3E 45%, #021a10 100%);
+}
+.page-hero.hero-green::before {
+  width: 560px; height: 560px;
+  top: -130px; left: -80px;
+  background: radial-gradient(circle, rgba(16,185,129,.6) 0%, rgba(5,150,105,.35) 40%, transparent 70%);
+  animation: aurora-drift 13s ease-in-out infinite;
+}
+.page-hero.hero-green::after {
+  width: 420px; height: 420px;
+  bottom: -90px; right: 12%;
+  background: radial-gradient(circle, rgba(52,211,153,.4) 0%, rgba(6,95,70,.25) 45%, transparent 70%);
+  animation: aurora-drift-2 17s ease-in-out infinite;
+}
+.page-hero.hero-green .silk-overlay {
+  background: linear-gradient(270deg, rgba(16,185,129,.0), rgba(52,211,153,.1), rgba(16,185,129,.0), rgba(167,243,208,.08));
+}
+.page-hero.hero-green .aurora-particles span { background: rgba(52,211,153,.85); }
+.page-hero.hero-green .overline { color: #6EE7B7; }
+
+/* -----------------------------------------------
+   MAIN/BRAND VARIANT — General Pages
+   Navy background + Gold/Blue aurora
+   ----------------------------------------------- */
+.page-hero.hero-main {
+  background: linear-gradient(160deg, #060f24 0%, #0D1B3E 50%, #0a1628 100%);
+}
+.page-hero.hero-main::before {
+  width: 600px; height: 600px;
+  top: -150px; left: -100px;
+  background: radial-gradient(circle, rgba(245,158,11,.4) 0%, rgba(37,99,235,.2) 40%, transparent 70%);
+  animation: aurora-drift 15s ease-in-out infinite;
+}
+.page-hero.hero-main::after {
+  width: 450px; height: 450px;
+  bottom: -100px; right: 5%;
+  background: radial-gradient(circle, rgba(37,99,235,.3) 0%, rgba(245,158,11,.15) 45%, transparent 70%);
+  animation: aurora-drift-2 20s ease-in-out infinite;
+}
+.page-hero.hero-main .silk-overlay {
+  background: linear-gradient(270deg, rgba(245,158,11,.0), rgba(37,99,235,.08), rgba(245,158,11,.0), rgba(253,186,116,.06));
+}
+.page-hero.hero-main .aurora-particles span { background: rgba(245,158,11,.7); }
+.page-hero.hero-main .overline { color: var(--gold); }
+
+/* Particle positions (pre-defined stagger) */
+.aurora-particles span:nth-child(1)  { left: 10%; width:2px; height:2px; animation-duration:6s;  animation-delay:0s; }
+.aurora-particles span:nth-child(2)  { left: 20%; width:3px; height:3px; animation-duration:8s;  animation-delay:1s; }
+.aurora-particles span:nth-child(3)  { left: 35%; width:2px; height:2px; animation-duration:7s;  animation-delay:2s; }
+.aurora-particles span:nth-child(4)  { left: 50%; width:4px; height:4px; animation-duration:9s;  animation-delay:.5s; }
+.aurora-particles span:nth-child(5)  { left: 65%; width:2px; height:2px; animation-duration:6.5s;animation-delay:3s; }
+.aurora-particles span:nth-child(6)  { left: 80%; width:3px; height:3px; animation-duration:8.5s;animation-delay:1.5s; }
+.aurora-particles span:nth-child(7)  { left: 90%; width:2px; height:2px; animation-duration:7.5s;animation-delay:4s; }
+.aurora-particles span:nth-child(8)  { left: 15%; width:2px; height:2px; animation-duration:10s; animation-delay:2.5s; }
+.aurora-particles span:nth-child(9)  { left: 45%; width:3px; height:3px; animation-duration:5.5s;animation-delay:.8s; }
+.aurora-particles span:nth-child(10) { left: 72%; width:2px; height:2px; animation-duration:9.5s;animation-delay:3.5s; }
 
 .page-hero-light {
   padding-top: 8rem;
   padding-bottom: 4rem;
   background: linear-gradient(to bottom, var(--bg-light), var(--white));
 }
+
 
 /* =============================================
    PRICING CARDS

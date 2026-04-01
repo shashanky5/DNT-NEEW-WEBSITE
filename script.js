@@ -40,6 +40,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ---- Desktop Services Dropdown: click-to-lock ---- */
+  const servicesWrap = document.querySelector('.nav-services-wrap');
+  const servicesBtn  = servicesWrap ? servicesWrap.querySelector('.nav-services-btn') : null;
+  if (servicesWrap && servicesBtn) {
+    // Click toggles pinned state
+    servicesBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      servicesWrap.classList.toggle('pinned');
+    });
+
+    // Clicking a link inside the dropdown closes the pin
+    servicesWrap.querySelectorAll('.services-dropdown a').forEach(link => {
+      link.addEventListener('click', () => {
+        servicesWrap.classList.remove('pinned');
+      });
+    });
+
+    // Click outside the wrap → remove pin
+    document.addEventListener('click', (e) => {
+      if (!servicesWrap.contains(e.target)) {
+        servicesWrap.classList.remove('pinned');
+      }
+    });
+
+    // Escape key → remove pin
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') servicesWrap.classList.remove('pinned');
+    });
+  }
+
   /* ---- Mobile Services Sub-menu ---- */
   const mobileServicesBtn = document.getElementById('mobile-services-btn');
   const mobileServicesSub = document.getElementById('mobile-services-sub');
