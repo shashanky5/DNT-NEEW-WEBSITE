@@ -3,6 +3,27 @@
    ============================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
+  /* ---- Theme Management ---- */
+  const initTheme = () => {
+    const savedTheme = localStorage.getItem('dnt-theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  };
+  
+  // Run immediately to avoid flash
+  initTheme();
+
+  const themeToggleBtns = document.querySelectorAll('.theme-toggle');
+  themeToggleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const currentTheme = document.documentElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('dnt-theme', newTheme);
+      
+      // Optional: Add haptic feedback or sound if desired
+    });
+  });
 
   /* ---- Scroll Progress Bar ---- */
   const progressBar = document.getElementById('scroll-progress');
@@ -148,18 +169,45 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---- Scroll Reveal (IntersectionObserver) ---- */
-  const reveals = document.querySelectorAll('.reveal');
-  if (reveals.length) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
+  /* ---- Scroll Reveal (Staggered IntersectionObserver) ---- */
+  const observerOptions = {
+    threshold: 0.15,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        if (entry.target.classList.contains('animate-stagger')) {
+          const children = entry.target.querySelectorAll('.reveal');
+          children.forEach((child, index) => {
+            setTimeout(() => {
+              child.classList.add('visible');
+            }, index * 150);
+          });
+        } else {
           entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
         }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    reveals.forEach(el => observer.observe(el));
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.reveal, .animate-stagger').forEach(el => revealObserver.observe(el));
+
+  /* ---- Hero Parallax (Mouse Tracking) ---- */
+  const hero = document.getElementById('hero');
+  if (hero) {
+    hero.addEventListener('mousemove', (e) => {
+      const { clientX, clientY } = e;
+      const xPos = (clientX / window.innerWidth - 0.5) * 30;
+      const yPos = (clientY / window.innerHeight - 0.5) * 30;
+      
+      const particles = hero.querySelector('.aurora-particles');
+      if (particles) {
+        particles.style.transform = `translate(${xPos}px, ${yPos}px)`;
+      }
+    });
   }
 
   /* ---- Animated Number Counters ---- */

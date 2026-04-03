@@ -79,6 +79,12 @@
         <a href="packages.html" class="nav-link" data-path="/packages.html">Packages</a>
         <a href="blog.html" class="nav-link" data-path="/blog.html">Blog</a>
         <a href="contact.html" class="nav-link" data-path="/contact.html">Contact</a>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="18.36" x2="5.64" y2="19.78"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
       </div>
 
       <a href="contact.html" class="nav-cta-btn">
@@ -127,18 +133,14 @@
 </section>
 
 <!-- OUR STORY -->
-<section class="section" style="background:var(--bg-light)">
+<section class="section bg-white" id="story">
   <div class="container">
     <div class="grid-half" style="align-items:center">
-      <div class="reveal">
-        <span class="overline">Our Story</span>
-        <h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin:.5rem 0 1.5rem">From CA Practice to Integrated Business Platform</h2>
-        <div style="color:var(--text-muted);line-height:1.8;display:flex;flex-direction:column;gap:1rem">
-          <p>Digital Next Consultancy started as a traditional CA practice, helping SMEs navigate Indian statutory compliance. Over the years, we noticed clients struggling to manage digital growth alongside compliance.</p>
-          <p>Most businesses juggled multiple vendors — a CA firm, a digital agency, and an IT vendor. This fragmented approach led to higher costs and missed opportunities.</p>
-          <p>In 2025, we transformed into Digital Next Consultancy — India's first unified platform combining CA-led compliance, digital marketing, and IT automation. Today we serve 40+ clients.</p>
-        </div>
-      </div>
+      <div class="section-heading reveal">
+      <span class="overline">Our Vision</span>
+      <h2 class="section-title">India's Trusted Business Scaling Partner</h2>
+      <p class="section-subtitle">We bridge the gap between complex legal compliance and modern digital growth, providing a single-window solution for the new-age entrepreneur.</p>
+    </div>
       <div class="reveal reveal-delay-2">
         <img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Team collaboration" style="border-radius:16px;width:100%;object-fit:cover;box-shadow:0 20px 60px rgba(0,0,0,.15)" />
       </div>
@@ -146,84 +148,162 @@
   </div>
 </section>
 
-<!-- MISSION & VISION -->
-<section class="section" style="background:#fff">
+<!-- DASHBOARD PREVIEW -->
+<section class="section bg-light" id="preview">
   <div class="container">
-    <div class="grid-half">
-      <div class="reveal tilt-card" style="background:var(--navy);border-radius:20px;padding:2.5rem;color:#fff">
-        <div style="width:56px;height:56px;border-radius:50%;background:rgba(245,158,11,.2);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:1rem">Our Mission</h3>
-        <p style="color:rgba(255,255,255,.8);line-height:1.8">To be India's most trusted single platform for business compliance and digital growth, empowering SMEs to focus on what they do best while we handle the rest.</p>
+    <div class="grid-half animate-stagger">
+      <div class="reveal card">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></svg></div>
+          <h3 class="card-title">Our Mission</h3>
+          <p class="card-text">To be India's most trusted single platform for business compliance and digital growth, empowering SMEs to focus on what they do best while we handle the rest.</p>
+        </div>
       </div>
-      <div class="reveal reveal-delay-2 tilt-card" style="background:var(--blue);border-radius:20px;padding:2.5rem;color:#fff">
-        <div style="width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.8rem;margin-bottom:1rem">Our Vision</h3>
-        <p style="color:rgba(255,255,255,.8);line-height:1.8">To transform how Indian businesses approach growth — from fragmented vendor management to unified, technology-powered solutions that deliver measurable results.</p>
+      <div class="reveal card">
+        <div class="card-body">
+          <div class="card-icon card-icon-blue"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3 class="card-title">Our Vision</h3>
+          <p class="card-text">To transform how Indian businesses approach growth — from fragmented vendor management to unified, technology-powered solutions that deliver measurable results.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- VALUES -->
-<section class="section" style="background:var(--bg-light)">
+<!-- CORE VALUES -->
+<section class="section bg-light" id="values">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline">Our Values</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">What We Stand For</h2><p class="section-subtitle">The principles that guide every interaction and decision</p></div>
-    <div class="grid-4">
-      <div class="card tilt-card reveal reveal-delay-1" style="text-align:center;padding:2rem"><div class="card-icon card-icon-gold" style="margin:0 auto 1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4 class="font-heading" style="color:var(--navy);font-size:1.05rem;margin-bottom:.5rem">Transparency</h4><p style="color:var(--text-muted);font-size:.9rem">Clear pricing, documented SOPs, no hidden costs</p></div>
-      <div class="card tilt-card reveal reveal-delay-2" style="text-align:center;padding:2rem"><div class="card-icon card-icon-gold" style="margin:0 auto 1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><h4 class="font-heading" style="color:var(--navy);font-size:1.05rem;margin-bottom:.5rem">Integrity</h4><p style="color:var(--text-muted);font-size:.9rem">CA-led ethical practices in every engagement</p></div>
-      <div class="card tilt-card reveal reveal-delay-3" style="text-align:center;padding:2rem"><div class="card-icon card-icon-gold" style="margin:0 auto 1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/></svg></div><h4 class="font-heading" style="color:var(--navy);font-size:1.05rem;margin-bottom:.5rem">Innovation</h4><p style="color:var(--text-muted);font-size:.9rem">Leveraging technology for business growth</p></div>
-      <div class="card tilt-card reveal reveal-delay-4" style="text-align:center;padding:2rem"><div class="card-icon card-icon-gold" style="margin:0 auto 1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><h4 class="font-heading" style="color:var(--navy);font-size:1.05rem;margin-bottom:.5rem">Client-First</h4><p style="color:var(--text-muted);font-size:.9rem">Your success is our primary metric</p></div>
+    <div class="section-heading reveal">
+      <span class="overline">Dashboard Features</span>
+      <h2 class="section-title">The Power of AI Compliance</h2>
+    </div>
+    <div class="grid-4 animate-stagger">
+      <div class="card reveal reveal-delay-1">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3 class="card-title">Integrity First</h3>
+          <p class="card-text">Every filing, every line of code, and every campaign is executed with total transparency and ethical standards.</p>
+        </div>
+      </div>
+      <div class="card reveal reveal-delay-2">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+          <h3 class="card-title">Transparency</h3>
+          <p class="card-text">Clear pricing, documented SOPs, no hidden costs</p>
+        </div>
+      </div>
+      <div class="card reveal reveal-delay-3">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/></svg></div>
+          <h3 class="card-title">Innovation</h3>
+          <p class="card-text">Leveraging technology for business growth</p>
+        </div>
+      </div>
+      <div class="card reveal reveal-delay-4">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+          <h3 class="card-title">Client-First</h3>
+          <p class="card-text">Your success is our primary metric</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- TEAM -->
-<section class="section" style="background:#fff">
+<section class="section">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline">Leadership</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Meet Our Team</h2><p class="section-subtitle">Experienced professionals driving your business growth</p></div>
-    <div class="grid-3">
-      <div class="team-card reveal reveal-delay-1 tilt-card"><div class="team-img"><img src="https://images.pexels.com/photos/7580761/pexels-photo-7580761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300&w=300" alt="Vinod Gupta" /></div><div class="team-info"><h4 class="font-heading" style="color:var(--navy)">Vinod Gupta</h4><p style="color:var(--blue);font-weight:500;margin:.25rem 0 .75rem">CA &amp; Founder</p><p style="color:var(--text-muted);font-size:.88rem">Chartered Accountant with 15+ years of experience in statutory compliance and business advisory</p></div></div>
-      <div class="team-card reveal reveal-delay-2 tilt-card"><div class="team-img"><img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300&w=300" alt="Neha Sharma" /></div><div class="team-info"><h4 class="font-heading" style="color:var(--navy)">Neha Sharma</h4><p style="color:var(--blue);font-weight:500;margin:.25rem 0 .75rem">Digital Marketing Head</p><p style="color:var(--text-muted);font-size:.88rem">Expert in SEO, paid advertising, and digital strategy with Fortune 500 experience</p></div></div>
-      <div class="team-card reveal reveal-delay-3 tilt-card"><div class="team-img"><img src="https://images.pexels.com/photos/7580761/pexels-photo-7580761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300&w=300" alt="Rahul Verma" /></div><div class="team-info"><h4 class="font-heading" style="color:var(--navy)">Rahul Verma</h4><p style="color:var(--blue);font-weight:500;margin:.25rem 0 .75rem">Technology Lead</p><p style="color:var(--text-muted);font-size:.88rem">Full-stack developer and ERP specialist with expertise in business automation</p></div></div>
+    <div class="section-heading reveal">
+      <h2 class="section-title">Core Business Packages</h2>
+      <p class="section-subtitle">Comprehensive solutions for registration and foundational compliance.</p>
+    </div>
+    <div class="grid-3 animate-stagger">
+      <div class="team-card reveal tilt-card">
+        <div class="team-img"><img src="https://images.pexels.com/photos/7580761/pexels-photo-7580761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300&w=300" alt="Vinod Gupta" /></div>
+        <div class="team-info">
+          <h4 class="card-title">Vinod Gupta</h4>
+          <p class="card-text">CA & Founder</p>
+          <p class="card-text">Chartered Accountant with 15+ years of experience in statutory compliance and business advisory</p>
+        </div>
+      </div>
+      <div class="team-card reveal tilt-card">
+        <div class="team-img"><img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300&w=300" alt="Neha Sharma" /></div>
+        <div class="team-info">
+          <h4 class="card-title">Neha Sharma</h4>
+          <p class="card-text">Digital Marketing Head</p>
+          <p class="card-text">Expert in SEO, paid advertising, and digital strategy with Fortune 500 experience</p>
+        </div>
+      </div>
+      <div class="team-card reveal tilt-card">
+        <div class="team-img"><img src="https://images.pexels.com/photos/7580761/pexels-photo-7580761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=300&w=300" alt="Rahul Verma" /></div>
+        <div class="team-info">
+          <h4 class="card-title">Rahul Verma</h4>
+          <p class="card-text">Technology Lead</p>
+          <p class="card-text">Full-stack developer and ERP specialist with expertise in business automation</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- WHY DIFFERENT -->
-<section class="section" style="background:var(--navy)">
+<section class="section" style="background:var(--bg-dark)">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline overline-white">Our Difference</span><h2 class="section-title-white" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Why We're Different</h2></div>
+    <div class="section-heading reveal"><span class="overline overline-white">Our Difference</span><h2 class="section-title-white">Why We're Different</h2></div>
     <div class="grid-3">
-      <div class="reveal reveal-delay-1" style="background:rgba(255,255,255,.1);border-radius:16px;padding:2rem;text-align:center;border:1px solid rgba(255,255,255,.1)"><div style="width:64px;height:64px;border-radius:50%;background:rgba(245,158,11,.2);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div><h4 class="font-heading" style="color:#fff;font-size:1.2rem;margin-bottom:.75rem">CA Credibility</h4><p style="color:rgba(255,255,255,.7);font-size:.9rem">Statutory accuracy backed by qualified Chartered Accountants</p></div>
-      <div class="reveal reveal-delay-2" style="background:rgba(255,255,255,.1);border-radius:16px;padding:2rem;text-align:center;border:1px solid rgba(255,255,255,.1)"><div style="width:64px;height:64px;border-radius:50%;background:rgba(245,158,11,.2);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg></div><h4 class="font-heading" style="color:#fff;font-size:1.2rem;margin-bottom:.75rem">IT Expertise</h4><p style="color:rgba(255,255,255,.7);font-size:.9rem">Technology solutions by certified professionals</p></div>
-      <div class="reveal reveal-delay-3" style="background:rgba(255,255,255,.1);border-radius:16px;padding:2rem;text-align:center;border:1px solid rgba(255,255,255,.1)"><div style="width:64px;height:64px;border-radius:50%;background:rgba(245,158,11,.2);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h4 class="font-heading" style="color:#fff;font-size:1.2rem;margin-bottom:.75rem">Unified Dashboard</h4><p style="color:rgba(255,255,255,.7);font-size:.9rem">Single platform for all business needs</p></div>
+      <div class="reveal reveal-delay-1 card">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div>
+          <h4 class="card-title">CA Credibility</h4>
+          <p class="card-text">Statutory accuracy backed by qualified Chartered Accountants</p>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2 card">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg></div>
+          <h4 class="card-title">IT Expertise</h4>
+          <p class="card-text">Technology solutions by certified professionals</p>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-3 card">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <h4 class="card-title">Unified Dashboard</h4>
+          <p class="card-text">Single platform for all business needs</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- PARTNERS -->
-<section class="section" style="background:var(--bg-light)">
+<!-- PRICING PLANS -->
+<section class="section bg-white" id="pricing">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline">Ecosystem</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Our Tools &amp; Partners</h2></div>
-    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:2rem 3rem">
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">Tally</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">Zoho</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">SAP</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">Google Partner</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">Meta Partner</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">Make.com</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">HubSpot</span>
-      <span class="reveal font-heading" style="font-size:1.2rem;color:var(--navy);opacity:.5;font-weight:600">AWS</span>
+    <div class="section-heading reveal"><span class="overline">Ecosystem</span><h2 class="section-title">Our Tools &amp; Partners</h2></div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:2rem 3rem" class="animate-stagger">
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">Tally</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">Zoho</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">SAP</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">Google Partner</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">Meta Partner</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">Make.com</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">HubSpot</span>
+      <span class="reveal font-heading" style="font-size:1.2rem;opacity:.4;font-weight:600">AWS</span>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="section" style="background:var(--navy)">
-  <div class="container text-center reveal" style="max-width:700px">
-    <h2 class="section-title-white" style="font-size:clamp(1.6rem,3vw,2.2rem)">Ready to experience the DNT difference?</h2>
-    <p style="color:rgba(255,255,255,.7);margin:1.25rem 0 2rem">Let's discuss how we can help your business grow.</p>
-    <a href="contact.html" class="btn btn-gold btn-lg btn-magnetic">Get in Touch →</a>
+<!-- ======================== FINAL CTA (LOCKED DARK) ======================== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <h2>Join 1000+ Thriving Businesses</h2>
+      <p>Experience the Digital Next difference. Let's build your success story together.</p>
+      <div class="hero-btns">
+        <a href="contact.html" class="btn btn-gold btn-lg">Get Free Consultation →</a>
+        <a href="tel:+918130035039" class="btn btn-outline btn-lg">Call our Experts</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -232,8 +312,8 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo-icon">DN</div>
-        <div style="font-family:'Outfit',sans-serif;font-weight:600;font-size:1.1rem">Digital Next</div>
-        <div style="font-size:.75rem;opacity:.6;margin-bottom:1rem">Consultancy Pvt. Ltd.</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:1.3rem;margin-bottom:0.25rem;color:var(--text-primary)">Digital Next</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:500;font-size:0.85rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.5rem">Consultancy Pvt. Ltd.</div>
         <p class="footer-desc">Where Compliance Meets Digital Excellence. India's first CA + IT single platform for complete business growth.</p>
         <a href="tel:+918130035039" class="footer-contact-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 8.81 19.79 19.79 0 011.61 2.18 2 2 0 013.6 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 7.91a16 16 0 006.18 6.18l.95-.95a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>

@@ -6,13 +6,25 @@
   <meta name="description" content="DNT's proprietary AI Compliance Dashboard – real-time GST, TDS, ROC deadline alerts, document management and business analytics in one place." />
   <link rel="stylesheet" href="style.css" />
   <style>
-    .dash-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:1.5rem;text-align:center;}
-    .dash-stat-num{font-family:'Playfair Display',serif;font-size:2.5rem;font-weight:700;line-height:1;}
-    .feature-row{display:grid;gap:1.5rem;}
-    @media(min-width:768px){.feature-row{grid-template-columns:repeat(2,1fr);}}
-    @media(min-width:1024px){.feature-row{grid-template-columns:repeat(3,1fr);}}
-    .feat-card{background:#fff;border-radius:14px;padding:1.75rem;border:1px solid var(--border);transition:transform .3s,box-shadow .3s;}
-    .feat-card:hover{transform:translateY(-4px);box-shadow:var(--card-hover);}
+    .dash-stat {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--glass-border);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      transition: transform 0.4s var(--ease-apple);
+    }
+    .dash-stat:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .dash-stat-num {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
   </style>
 </head>
 <body>
@@ -87,6 +99,12 @@
         <a href="packages.html" class="nav-link" data-path="/packages.html">Packages</a>
         <a href="blog.html" class="nav-link" data-path="/blog.html">Blog</a>
         <a href="contact.html" class="nav-link" data-path="/contact.html">Contact</a>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="18.36" x2="5.64" y2="19.78"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
       </div>
 
       <a href="contact.html" class="nav-cta-btn">
@@ -120,103 +138,142 @@
   </div>
 </nav>
 
-<!-- HERO -->
-<section class="page-hero hero-main">
+<section class="page-hero">
   <div class="silk-overlay"></div>
-  <div class="aurora-particles">
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
-  <div class="container page-hero-content text-center reveal">
-    <span class="overline overline-white">✦ Proprietary Technology</span>
-    <h1 style="color:#fff;font-size:clamp(2rem,5vw,3.5rem);margin-top:.75rem">AI Compliance Dashboard</h1>
-    <p style="color:rgba(255,255,255,.8);font-size:1.1rem;margin:1.25rem auto 2.5rem;max-width:640px">India's first AI-powered compliance management platform. Never miss a deadline. Track all filings. Get real-time alerts — all in one place.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center">
-      <a href="contact.html" class="btn btn-gold btn-lg">Request Demo →</a>
-      <a href="packages.html" class="btn btn-ghost btn-lg">View Packages</a>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:4rem">
-      <div style="grid-column:span 2"><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem">
-        <div class="dash-stat"><div class="dash-stat-num text-gold"><span class="counter" data-target="500" data-suffix="+">0+</span></div><p style="color:rgba(255,255,255,.7);font-size:.85rem;margin-top:.5rem">Deadlines Tracked</p></div>
-        <div class="dash-stat"><div class="dash-stat-num text-gold"><span class="counter" data-target="99" data-suffix="%">0%</span></div><p style="color:rgba(255,255,255,.7);font-size:.85rem;margin-top:.5rem">Accuracy Rate</p></div>
-        <div class="dash-stat"><div class="dash-stat-num text-gold"><span class="counter" data-target="40" data-suffix="+">0+</span></div><p style="color:rgba(255,255,255,.7);font-size:.85rem;margin-top:.5rem">Active Users</p></div>
-        <div class="dash-stat"><div class="dash-stat-num text-gold"><span class="counter" data-target="24" data-suffix="/7">0</span></div><p style="color:rgba(255,255,255,.7);font-size:.85rem;margin-top:.5rem">Monitoring</p></div>
-      </div></div>
-    </div>
-  </div>
-</section>
-
-<!-- FEATURES -->
-<section class="section" style="background:var(--bg-light)">
-  <div class="container">
-    <div class="section-heading reveal"><span class="overline">Dashboard Features</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Everything You Need in One Place</h2><p class="section-subtitle">Powerful tools designed specifically for Indian businesses</p></div>
-    <div class="feature-row">
-      <div class="feat-card reveal reveal-delay-1">
-        <div class="card-icon card-icon-gold" style="margin-bottom:1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Compliance Calendar</h4>
-        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">Automated deadline tracking for GST, TDS, ROC, ITR and all statutory filings. Smart reminders 30, 15, and 7 days before due dates.</p>
+  <div class="container relative z-3">
+    <div class="hero-content text-center">
+      <span class="overline reveal">✦ Proprietary Technology</span>
+      <h1 class="gradient-text reveal">AI Compliance Dashboard</h1>
+      <p class="hero-sub reveal" style="margin:1.25rem auto 2.5rem">India's first AI-powered compliance management platform. Never miss a deadline. Track all filings. Get real-time alerts — all in one place.</p>
+      <div class="hero-btns animate-stagger" style="justify-content:center">
+        <a href="contact.html" class="btn btn-gold btn-lg btn-shine">Request Demo →</a>
+        <a href="packages.html" class="btn btn-ghost btn-lg">View Packages</a>
       </div>
-      <div class="feat-card reveal reveal-delay-2">
-        <div class="card-icon card-icon-blue" style="margin-bottom:1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Health Score</h4>
-        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">A live compliance health score that measures your business's regulatory standing and flags areas needing attention.</p>
-      </div>
-      <div class="feat-card reveal reveal-delay-3">
-        <div class="card-icon card-icon-green" style="margin-bottom:1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Document Vault</h4>
-        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">Secure cloud storage for all your business documents — certificates, returns, invoices — with instant retrieval.</p>
-      </div>
-      <div class="feat-card reveal reveal-delay-1">
-        <div class="card-icon card-icon-gold" style="margin-bottom:1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Business Analytics</h4>
-        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">Real-time financial analytics, GST ITC utilization, expense tracking, and revenue trends in visual dashboards.</p>
-      </div>
-      <div class="feat-card reveal reveal-delay-2">
-        <div class="card-icon card-icon-blue" style="margin-bottom:1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 8.81 19.79 19.79 0 011.61 2.18 2 2 0 013.6 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 7.91a16 16 0 006.18 6.18l.95-.95a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Smart Alerts</h4>
-        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">WhatsApp, SMS, and email alerts for every compliance deadline. Never pay a penalty due to a missed filing again.</p>
-      </div>
-      <div class="feat-card reveal reveal-delay-3">
-        <div class="card-icon card-icon-green" style="margin-bottom:1rem"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">CA Access Portal</h4>
-        <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7">Give your CA secure, role-based access to your data. Collaborate seamlessly without sharing sensitive credentials.</p>
+      
+      <div class="grid-4 animate-stagger" style="margin-top:5rem">
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num text-gold">500+</div>
+          <p style="color:rgba(255,255,255,0.6);font-size:0.85rem">Deadlines Tracked</p>
+        </div>
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num text-gold">99%</div>
+          <p style="color:rgba(255,255,255,0.6);font-size:0.85rem">Accuracy Rate</p>
+        </div>
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num text-gold">40+</div>
+          <p style="color:rgba(255,255,255,0.6);font-size:0.85rem">Active Users</p>
+        </div>
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num text-gold">24/7</div>
+          <p style="color:rgba(255,255,255,0.6);font-size:0.85rem">Monitoring</p>
+          <div class="dash-stat-num">500+</div>
+          <p>Deadlines Tracked</p>
+        </div>
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num">99%</div>
+          <p>Accuracy Rate</p>
+        </div>
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num">40+</div>
+          <p>Active Users</p>
+        </div>
+        <div class="dash-stat reveal">
+          <div class="dash-stat-num">24/7</div>
+          <p>Monitoring</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="section" style="background:#fff">
+<!-- AI AGENTS -->
+<section class="section bg-light" id="agents">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline">How It Works</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Get Started in 3 Steps</h2></div>
+    <div class="section-heading reveal">
+      <span class="overline">Dashboard Features</span>
+      <h2 class="section-title">The Power of AI Compliance</h2>
+    </div>
+    <div class="grid-3 animate-stagger">
+      <div class="flip-card reveal">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <div class="card-icon card-icon-gold"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <h4 class="card-title">Smart Calendar</h4>
+            <div class="flip-card-hint">Hover to see more</div>
+          </div>
+          <div class="flip-card-back">
+            <p class="card-text">Automated deadline tracking for GST, TDS, ROC, and ITR. Smart reminders at 30, 15, and 7 days.</p>
+          </div>
+        </div>
+      </div>
+      <div class="flip-card reveal">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <div class="card-icon card-icon-blue"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+            <h4 class="card-title">Health Score</h4>
+            <div class="flip-card-hint">Hover to see more</div>
+          </div>
+          <div class="flip-card-back">
+            <p class="card-text">Real-time measurement of your regulatory standing. Instantly flags risk areas.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <div class="card-body">
+          <div class="card-icon card-icon-green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+          <h3 class="card-title">Compliance Health</h3>
+          <p class="card-text">Automated tracking of GST, ROC, and ITR filing status with proactive deadline alerts.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD INSIGHTS -->
+<section class="section bg-white" id="insights">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="overline">AI Dashboard</span>
+      <h2 class="section-title">Your Business Compliance at a Glance</h2>
+      <p class="section-subtitle">Real-time tracking of GST deadlines, SEO performance, and automation health for our retainer clients.</p>
+    </div>
     <div class="grid-3">
-      <div class="card reveal reveal-delay-1" style="text-align:center;padding:2rem">
-        <div style="width:60px;height:60px;border-radius:50%;background:rgba(245,158,11,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);font-weight:700">1</span></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Subscribe to a Plan</h4>
-        <p style="color:var(--text-muted);font-size:.9rem">Choose Growth Accelerator or Enterprise plan to get dashboard access included.</p>
+      <div class="card reveal reveal-delay-1">
+        <div class="card-body">
+          <div class="card-icon card-icon-gold"><span style="font-family:'Outfit',sans-serif;font-size:1.5rem;font-weight:700">1</span></div>
+          <h4 class="card-title" style="margin-bottom:.75rem">Subscribe to a Plan</h4>
+          <p class="card-text">Choose Growth Accelerator or Enterprise plan to get dashboard access included.</p>
+        </div>
       </div>
-      <div class="card reveal reveal-delay-2" style="text-align:center;padding:2rem">
-        <div style="width:60px;height:60px;border-radius:50%;background:rgba(37,99,235,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--blue);font-weight:700">2</span></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Onboarding &amp; Setup</h4>
-        <p style="color:var(--text-muted);font-size:.9rem">Our team configures your dashboard, imports your compliance calendar and documents.</p>
-      </div>
-      <div class="card reveal reveal-delay-3" style="text-align:center;padding:2rem">
-        <div style="width:60px;height:60px;border-radius:50%;background:rgba(16,185,129,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem"><span style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--success);font-weight:700">3</span></div>
-        <h4 class="font-heading" style="color:var(--navy);margin-bottom:.6rem">Stay Compliant</h4>
-        <p style="color:var(--text-muted);font-size:.9rem">Receive alerts, track deadlines, and monitor your compliance health score in real time.</p>
+      <article class="card reveal reveal-delay-1">
+        <div class="card-body">
+          <div class="blog-meta"><span class="badge badge-gold">Compliance</span> • 5 min read</div>
+          <h3 class="card-title" style="font-size:1.2rem;margin:.75rem 0">Mastering GST for E-commerce</h3>
+          <p class="card-text">Complete guide to GST registration and filing requirements for selling online in India.</p>
+          <a href="blog-post.html" class="card-link" style="margin-top:1.5rem">Read Guide →</a>
+        </div>
+      </article>
+      <div class="card reveal reveal-delay-3">
+        <div class="card-body">
+          <div class="card-icon card-icon-green"><span style="font-family:'Outfit',sans-serif;font-size:1.5rem;font-weight:700">3</span></div>
+          <h4 class="card-title" style="margin-bottom:.75rem">Stay Compliant</h4>
+          <p class="card-text">Receive alerts, track deadlines, and monitor your compliance health score in real time.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="section" style="background:var(--navy)">
-  <div class="container text-center reveal" style="max-width:700px">
-    <h2 class="section-title-white" style="font-size:clamp(1.6rem,3vw,2.5rem)">Ready to take control of your compliance?</h2>
-    <p style="color:rgba(255,255,255,.7);margin:1.25rem 0 2rem">Book a free demo and see the platform in action.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center">
-      <a href="contact.html" class="btn btn-gold btn-lg">Request Free Demo →</a>
-      <a href="packages.html" class="btn btn-ghost btn-lg">View Packages</a>
+<!-- ======================== FINAL CTA (LOCKED DARK) ======================== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title" style="font-size:clamp(1.8rem,4vw,2.8rem);color:var(--white)">Ready for Total Visibility?</h2>
+      <p style="font-size:1.1rem;margin:1.5rem auto 2.5rem;max-width:600px;color:rgba(255,255,255,0.7)">Experience the power of real-time business health tracking. Let's build your custom dashboard today.</p>
+      <div class="hero-btns">
+        <a href="contact.html" class="btn btn-gold btn-lg">Request Demo Dashboard →</a>
+        <a href="tel:+918130035039" class="btn btn-outline btn-lg">Talk to an Expert</a>
+      </div>
     </div>
   </div>
 </section>
@@ -226,8 +283,8 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo-icon">DN</div>
-        <div style="font-family:'Outfit',sans-serif;font-weight:600;font-size:1.1rem">Digital Next</div>
-        <div style="font-size:.75rem;opacity:.6;margin-bottom:1rem">Consultancy Pvt. Ltd.</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:1.3rem;margin-bottom:0.25rem;color:var(--text-primary)">Digital Next</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:500;font-size:0.85rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.5rem">Consultancy Pvt. Ltd.</div>
         <p class="footer-desc">Where Compliance Meets Digital Excellence. India's first CA + IT single platform for complete business growth.</p>
         <a href="tel:+918130035039" class="footer-contact-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 8.81 19.79 19.79 0 011.61 2.18 2 2 0 013.6 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 7.91a16 16 0 006.18 6.18l.95-.95a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>

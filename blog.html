@@ -6,20 +6,17 @@
   <meta name="description" content="Expert insights on GST compliance, company registration, digital marketing and business growth for Indian SMEs." />
   <link rel="stylesheet" href="style.css" />
   <style>
-    .blog-filters{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--border);}
-    .filter-group{display:flex;flex-wrap:wrap;gap:.5rem;}
+    .blog-filters{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;padding:1.5rem 0;border-bottom:1px solid var(--glass-border);}
     .blog-search-wrap{position:relative;}
-    .blog-search-wrap svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--text-muted);}
-    #blog-search{padding:.55rem .75rem .55rem 2.25rem;border:1px solid var(--border);border-radius:8px;width:220px;font-size:.9rem;outline:none;}
-    #blog-search:focus{border-color:var(--blue);}
-    .featured-post{display:grid;gap:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:var(--card-shadow);transition:box-shadow .3s;}
-    .featured-post:hover{box-shadow:var(--card-hover);}
+    .blog-search-wrap svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:rgba(255,255,255,0.4);}
+    #blog-search{padding:.55rem .75rem .55rem 2.25rem;border:1px solid var(--glass-border);background:rgba(255,255,255,0.03);color:var(--white);border-radius:8px;width:220px;font-size:.9rem;outline:none;}
+    .featured-post{display:grid;gap:0;background:rgba(255,255,255,0.03);border:1px solid var(--glass-border);border-radius:24px;overflow:hidden;backdrop-filter:blur(10px);}
     @media(min-width:768px){.featured-post{grid-template-columns:1fr 1fr;}}
-    .featured-img{height:260px;overflow:hidden;}
+    .featured-img{height:300px;overflow:hidden;}
     @media(min-width:768px){.featured-img{height:auto;}}
-    .featured-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+    .featured-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease-apple);}
     .featured-post:hover .featured-img img{transform:scale(1.05);}
-    .featured-body{padding:2rem 2.5rem;display:flex;flex-direction:column;justify-content:center;}
+    .featured-body{padding:3rem;display:flex;flex-direction:column;justify-content:center;}
   </style>
 </head>
 <body>
@@ -94,6 +91,12 @@
         <a href="packages.html" class="nav-link" data-path="/packages.html">Packages</a>
         <a href="blog.html" class="nav-link" data-path="/blog.html">Blog</a>
         <a href="contact.html" class="nav-link" data-path="/contact.html">Contact</a>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="18.36" x2="5.64" y2="19.78"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
       </div>
 
       <a href="contact.html" class="nav-cta-btn">
@@ -127,85 +130,90 @@
   </div>
 </nav>
 
-<!-- HERO -->
-<section class="page-hero hero-main">
+<section class="page-hero">
   <div class="silk-overlay"></div>
-  <div class="aurora-particles">
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
-  <div class="container page-hero-content text-center reveal">
-    <span class="overline overline-white">Blog</span>
-    <h1 style="font-size:clamp(2rem,4vw,3.5rem);color:#fff;margin:.75rem 0 1rem">Insights &amp; Resources</h1>
-    <p style="color:rgba(255,255,255,.8);font-size:1.1rem;max-width:500px;margin:0 auto">Expert insights on compliance, digital marketing, and business growth</p>
+  <div class="container relative z-3">
+    <div class="hero-content text-center">
+      <span class="overline reveal">Insights</span>
+      <h1 class="gradient-text reveal">The Digital Next Blog</h1>
+      <p class="hero-sub reveal" style="margin:1.25rem auto 0;max-width:600px">Expert strategies on compliance, marketing, and technology to fuel your business growth.</p>
+    </div>
   </div>
 </section>
 
 <!-- FEATURED POST -->
-<section class="section-sm" style="background:var(--bg-light)">
+<section class="section-sm">
   <div class="container">
-    <a href="blog-post.html" class="featured-post reveal" style="display:block;text-decoration:none;color:inherit">
+    <a href="blog-post.html" class="featured-post reveal" style="display:block;text-decoration:none">
       <div class="featured-img"><img src="https://images.unsplash.com/photo-1772588627354-ca3617853217?crop=entropy&cs=srgb&fm=jpg&q=85&w=800" alt="GST Compliance" /></div>
       <div class="featured-body">
-        <span style="color:var(--blue);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em">Featured · Compliance</span>
-        <h2 class="font-heading" style="font-size:1.5rem;color:var(--navy);margin:.75rem 0 1rem;line-height:1.3">GST Compliance 2026: Everything Indian SMEs Need to Know</h2>
-        <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.5rem">Stay ahead of the curve with our comprehensive guide to GST compliance changes for the new financial year.</p>
+        <span class="badge badge-blue">Featured · Compliance</span>
+        <h2 class="font-heading card-title" style="font-size:1.5rem;margin:.75rem 0 1rem;line-height:1.3">GST Compliance 2026: Everything Indian SMEs Need to Know</h2>
+        <p class="card-text" style="margin-bottom:1.5rem">Stay ahead of the curve with our comprehensive guide to GST compliance changes for the new financial year.</p>
         <div style="display:flex;align-items:center;gap:1.5rem">
-          <span style="display:flex;align-items:center;gap:.4rem;color:var(--text-muted);font-size:.85rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Jan 15, 2026</span>
-          <span style="color:var(--blue);font-weight:600;font-size:.9rem">Read More →</span>
+          <span class="card-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Jan 15, 2026</span>
+          <span class="card-link">Read More →</span>
         </div>
       </div>
     </a>
   </div>
 </section>
 
-<!-- FILTERS -->
-<section style="background:#fff;padding:.5rem 0">
+<!-- BLOG GRID -->
+<section class="section bg-white">
   <div class="container">
     <div class="blog-filters">
       <div class="filter-group">
-        <button class="filter-btn active" data-category="All">All</button>
-        <button class="filter-btn" data-category="Compliance">Compliance</button>
-        <button class="filter-btn" data-category="Digital Marketing">Digital Marketing</button>
-        <button class="filter-btn" data-category="Technology">Technology</button>
-        <button class="filter-btn" data-category="Business Growth">Business Growth</button>
+        <button class="btn btn-sm btn-gold">All Posts</button>
+        <button class="btn btn-sm btn-ghost">Compliance</button>
+        <button class="btn btn-sm btn-ghost">Digital Growth</button>
+        <button class="btn btn-sm btn-ghost">Technology</button>
       </div>
       <div class="blog-search-wrap">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="blog-search" placeholder="Search articles..." />
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BLOG GRID -->
-<section class="section" style="background:#fff">
-  <div class="container">
-    <div class="grid-3" id="blog-grid">
-      <div class="blog-card-wrap reveal reveal-delay-1" data-category="Technology" data-title="How to Choose the Right ERP System for Your Business" data-excerpt="Tally, Zoho, SAP, or Odoo? We break down the pros and cons of each.">
-        <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?crop=entropy&cs=srgb&fm=jpg&q=85&w=400" alt="ERP System" /></div><div class="blog-body"><div style="display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><span style="color:var(--blue);font-size:.82rem;font-weight:500">Technology</span></div><h3 class="font-heading" style="font-size:1rem;color:var(--navy);margin-bottom:.6rem;line-height:1.4">How to Choose the Right ERP System for Your Business</h3><p style="color:var(--text-muted);font-size:.85rem;line-height:1.6;margin-bottom:1rem">Tally, Zoho, SAP, or Odoo? We break down the pros and cons of each ERP system for Indian SMEs.</p><div style="display:flex;align-items:center;justify-content:space-between"><span style="color:var(--text-muted);font-size:.78rem;display:flex;align-items:center;gap:.3rem"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>Jan 12, 2026</span><a href="blog-post.html" style="color:var(--blue);font-size:.85rem;font-weight:600">Read →</a></div></div></div>
-      </div>
-      <div class="blog-card-wrap reveal reveal-delay-2" data-category="Digital Marketing" data-title="SEO vs Paid Ads: Which is Right for Your Business?" data-excerpt="Understanding differences between organic and paid marketing.">
-        <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&q=85&w=400" alt="SEO vs Ads" /></div><div class="blog-body"><div style="display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><span style="color:var(--blue);font-size:.82rem;font-weight:500">Digital Marketing</span></div><h3 class="font-heading" style="font-size:1rem;color:var(--navy);margin-bottom:.6rem;line-height:1.4">SEO vs Paid Ads: Which is Right for Your Business?</h3><p style="color:var(--text-muted);font-size:.85rem;line-height:1.6;margin-bottom:1rem">Understanding the differences between organic and paid marketing strategies for maximum ROI.</p><div style="display:flex;align-items:center;justify-content:space-between"><span style="color:var(--text-muted);font-size:.78rem">Jan 10, 2026</span><a href="blog-post.html" style="color:var(--blue);font-size:.85rem;font-weight:600">Read →</a></div></div></div>
-      </div>
-      <div class="blog-card-wrap reveal reveal-delay-3" data-category="Compliance" data-title="5 Common ITR Filing Mistakes to Avoid" data-excerpt="Learn from common errors during income tax filing.">
-        <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1772588627354-ca3617853217?crop=entropy&cs=srgb&fm=jpg&q=85&w=400" alt="ITR Filing" /></div><div class="blog-body"><div style="display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><span style="color:var(--gold);font-size:.82rem;font-weight:500">Compliance</span></div><h3 class="font-heading" style="font-size:1rem;color:var(--navy);margin-bottom:.6rem;line-height:1.4">5 Common ITR Filing Mistakes to Avoid</h3><p style="color:var(--text-muted);font-size:.85rem;line-height:1.6;margin-bottom:1rem">Learn from common errors that businesses make during income tax filing and how to prevent them.</p><div style="display:flex;align-items:center;justify-content:space-between"><span style="color:var(--text-muted);font-size:.78rem">Jan 8, 2026</span><a href="blog-post.html" style="color:var(--blue);font-size:.85rem;font-weight:600">Read →</a></div></div></div>
+        <article class="card reveal reveal-delay-1">
+          <div class="blog-img"><img src="https://images.unsplash.com/photo-1772588627354-ca3617853217?crop=entropy&cs=srgb&fm=jpg&q=85&w=400" alt="ITR Filing" /></div>
+          <div class="card-body">
+            <div class="blog-meta"><span class="badge badge-gold">Compliance</span></div>
+            <h3 class="font-heading card-title" style="font-size:1rem;margin-bottom:.6rem;line-height:1.4">5 Common ITR Filing Mistakes to Avoid</h3>
+            <p class="card-text" style="margin-bottom:1rem">Learn from common errors that businesses make during income tax filing and how to prevent them.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between"><span class="card-meta">Jan 8, 2026</span><a href="blog-post.html" class="card-link">Read →</a></div>
+          </div>
+        </article>
       </div>
       <div class="blog-card-wrap reveal reveal-delay-1" data-category="Business Growth" data-title="Building a Strong Brand Identity for Your Startup" data-excerpt="From logo design to brand voice, create a memorable identity.">
-        <div class="blog-card"><div class="blog-img"><img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=400&w=600" alt="Brand Identity" /></div><div class="blog-body"><div style="display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><span style="color:var(--success);font-size:.82rem;font-weight:500">Business Growth</span></div><h3 class="font-heading" style="font-size:1rem;color:var(--navy);margin-bottom:.6rem;line-height:1.4">Building a Strong Brand Identity for Your Startup</h3><p style="color:var(--text-muted);font-size:.85rem;line-height:1.6;margin-bottom:1rem">From logo design to brand voice, create a memorable identity that resonates with your audience.</p><div style="display:flex;align-items:center;justify-content:space-between"><span style="color:var(--text-muted);font-size:.78rem">Jan 5, 2026</span><a href="blog-post.html" style="color:var(--blue);font-size:.85rem;font-weight:600">Read →</a></div></div></div>
+        <article class="card">
+          <div class="blog-img"><img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=400&w=600" alt="Brand Identity" /></div>
+          <div class="card-body">
+            <div class="blog-meta"><span class="badge badge-success">Business Growth</span></div>
+            <h3 class="font-heading card-title" style="font-size:1rem;margin-bottom:.6rem;line-height:1.4">Building a Strong Brand Identity for Your Startup</h3>
+            <p class="card-text" style="margin-bottom:1rem">From logo design to brand voice, create a memorable identity that resonates with your audience.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between"><span class="card-meta">Jan 5, 2026</span><a href="blog-post.html" class="card-link">Read →</a></div>
+          </div>
+        </article>
       </div>
       <div class="blog-card-wrap reveal reveal-delay-2" data-category="Technology" data-title="Process Automation: A Beginner's Guide" data-excerpt="How to identify automation opportunities and implement workflows.">
-        <div class="blog-card"><div class="blog-img"><img src="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?crop=entropy&cs=srgb&fm=jpg&q=85&w=400" alt="Automation" /></div><div class="blog-body"><div style="display:flex;align-items:center;gap:.4rem;margin-bottom:.75rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--blue)" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg><span style="color:var(--blue);font-size:.82rem;font-weight:500">Technology</span></div><h3 class="font-heading" style="font-size:1rem;color:var(--navy);margin-bottom:.6rem;line-height:1.4">Process Automation: A Beginner's Guide</h3><p style="color:var(--text-muted);font-size:.85rem;line-height:1.6;margin-bottom:1rem">How to identify automation opportunities and implement workflows that save time and reduce errors.</p><div style="display:flex;align-items:center;justify-content:space-between"><span style="color:var(--text-muted);font-size:.78rem">Jan 3, 2026</span><a href="blog-post.html" style="color:var(--blue);font-size:.85rem;font-weight:600">Read →</a></div></div></div>
+        <article class="card">
+          <div class="blog-img"><img src="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?crop=entropy&cs=srgb&fm=jpg&q=85&w=400" alt="Automation" /></div>
+          <div class="card-body">
+            <div class="blog-meta"><span class="badge badge-blue">Technology</span></div>
+            <h3 class="font-heading card-title" style="font-size:1rem;margin-bottom:.6rem;line-height:1.4">Process Automation: A Beginner's Guide</h3>
+            <p class="card-text" style="margin-bottom:1rem">How to identify automation opportunities and implement workflows that save time and reduce errors.</p>
+            <div style="display:flex;align-items:center;justify-content:space-between"><span class="card-meta">Jan 3, 2026</span><a href="blog-post.html" class="card-link">Read →</a></div>
+          </div>
+        </article>
       </div>
     </div>
   </div>
 </section>
 
-<!-- NEWSLETTER -->
-<section class="section" style="background:var(--navy);text-align:center">
+<!-- CONTACT FORM -->
+<section class="section bg-white" id="contact">
   <div class="container reveal" style="max-width:600px">
-    <h2 class="section-title-white" style="font-size:clamp(1.6rem,3vw,2.2rem)">Stay Updated</h2>
-    <p style="color:rgba(255,255,255,.7);margin:1rem 0 2rem">Get the latest insights on compliance and digital growth delivered to your inbox.</p>
+    <div class="section-heading reveal">
+      <span class="overline">DNT Insights</span>
+      <h2 class="section-title" style="font-size:clamp(1.8rem,4vw,2.5rem);margin-top:.5rem">Latest in Compliance &amp; Tech</h2>
+      <p class="section-subtitle">Expert guides, regulatory updates, and digital growth strategies for Indian entrepreneurs.</p>
+    </div>
     <div style="display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center">
       <input type="email" placeholder="Enter your email" style="flex:1;min-width:220px;padding:.75rem 1rem;border:1px solid rgba(255,255,255,.2);border-radius:10px;background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;outline:none" />
       <button class="btn btn-gold" style="white-space:nowrap">Subscribe →</button>
@@ -218,8 +226,8 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo-icon">DN</div>
-        <div style="font-family:'Outfit',sans-serif;font-weight:600;font-size:1.1rem">Digital Next</div>
-        <div style="font-size:.75rem;opacity:.6;margin-bottom:1rem">Consultancy Pvt. Ltd.</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:1.3rem;margin-bottom:0.25rem;color:var(--text-primary)">Digital Next</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:500;font-size:0.85rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.5rem">Consultancy Pvt. Ltd.</div>
         <p class="footer-desc">Where Compliance Meets Digital Excellence. India's first CA + IT single platform for complete business growth.</p>
         <a href="tel:+918130035039" class="footer-contact-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 8.81 19.79 19.79 0 011.61 2.18 2 2 0 013.6 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 7.91a16 16 0 006.18 6.18l.95-.95a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>

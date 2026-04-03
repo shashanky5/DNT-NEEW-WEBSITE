@@ -79,6 +79,12 @@
         <a href="packages.html" class="nav-link" data-path="/packages.html">Packages</a>
         <a href="blog.html" class="nav-link" data-path="/blog.html">Blog</a>
         <a href="contact.html" class="nav-link" data-path="/contact.html">Contact</a>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="18.36" x2="5.64" y2="19.78"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
       </div>
 
       <a href="contact.html" class="nav-cta-btn">
@@ -113,66 +119,54 @@
 </nav>
 
 <!-- HERO -->
-<section class="page-hero hero-main">
+<section class="page-hero">
   <div class="silk-overlay"></div>
-  <div class="aurora-particles">
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
-  <div class="container page-hero-content text-center reveal">
-    <span class="overline overline-white">✦ Simple, Transparent Pricing</span>
-    <h1 style="font-size:clamp(2rem,5vw,3.5rem);color:#fff;margin-top:.75rem">Choose Your Growth Path</h1>
-    <p style="color:rgba(255,255,255,.8);font-size:1.1rem;margin-top:1rem;max-width:600px;margin-left:auto;margin-right:auto">From startup registration to enterprise transformation. No hidden fees. Cancel anytime.</p>
+  <div class="container relative z-3">
+    <div class="hero-content">
+      <h1 class="gradient-text reveal">Flexible Service Packages</h1>
+      <p class="hero-sub reveal">Find the perfect balance of compliance, marketing, and technology for your business. Transparent pricing, maximum value, and complete peace of mind.</p>
+    </div>
   </div>
 </section>
 
 <!-- PACKAGES GRID -->
-<section class="section" style="background:#fff">
+<section class="section" style="background:rgba(255,255,255,0.01)">
   <div class="container">
-    <div class="grid-4">
+    <div class="grid-4 animate-stagger">
       <!-- Startup -->
       <div class="pricing-card tilt-card reveal reveal-delay-1">
         <div class="pricing-body">
-          <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1rem">
-            <div class="card-icon card-icon-green"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
-            <span class="badge badge-green">New Businesses</span>
-          </div>
-          <h3 class="font-heading" style="color:var(--navy);font-size:1.15rem">Startup Launch Pack</h3>
-          <p style="color:var(--text-muted);font-size:.85rem;margin:.4rem 0 1.25rem">Launch your business right</p>
+          <h3 class="font-heading card-title" style="font-size:1.15rem">Startup Launch Pack</h3>
+          <p class="card-text" style="font-size:.85rem;margin:.4rem 0 1.25rem">Launch your business right</p>
           <div style="border-bottom:1px solid var(--border);padding-bottom:1.25rem;margin-bottom:1.25rem">
-            <span class="price-amount">₹25,000</span><span class="price-period">one-time</span>
+            <span class="price-amount" style="color:var(--text-primary)">₹25,000</span><span class="price-period">one-time</span>
           </div>
           <ul class="pricing-features">
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Company/LLP/OPC Registration</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>GST Registration</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Professional Static Website</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Logo &amp; Branding Kit</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 Social Media Platforms Setup</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 Social Platforms Setup</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Google Business Profile</li>
           </ul>
         </div>
-        <div class="pricing-cta"><a href="contact.html" class="btn btn-navy btn-magnetic" style="width:100%;justify-content:center">Get Started</a></div>
+        <div class="pricing-cta"><a href="contact.html" class="btn btn-gold btn-magnetic" style="width:100%;justify-content:center">Get Started</a></div>
       </div>
       <!-- Growth -->
       <div class="pricing-card tilt-card reveal reveal-delay-2">
         <div class="pricing-body">
-          <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1rem">
-            <div class="card-icon card-icon-blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/></svg></div>
-            <span class="badge badge-blue">Growing SMEs</span>
-          </div>
-          <h3 class="font-heading" style="color:var(--navy);font-size:1.15rem">Digital Growth Retainer</h3>
-          <p style="color:var(--text-muted);font-size:.85rem;margin:.4rem 0 1.25rem">Grow your digital presence</p>
+          <h3 class="font-heading card-title" style="font-size:1.15rem">Digital Growth Retainer</h3>
+          <p class="card-text" style="font-size:.85rem;margin:.4rem 0 1.25rem">Grow your digital presence</p>
           <div style="border-bottom:1px solid var(--border);padding-bottom:1.25rem;margin-bottom:1.25rem">
-            <span class="price-amount">₹40,000</span><span class="price-period">/month</span>
-            <p style="font-size:.78rem;color:var(--text-muted);margin-top:.3rem">Save 10% with annual billing</p>
+            <span class="price-amount" style="color:var(--card-title)">₹40,000</span><span class="price-period">/month</span>
           </div>
           <ul class="pricing-features">
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Monthly GST Return Filing</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>SEO (On-page + Off-page)</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Google &amp; Meta Ads Management</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Monthly GST Filing</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>SEO (On + Off-page)</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Ads Management</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Social Media (3 Platforms)</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Monthly Performance Report</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Dedicated Account Manager</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Performance Report</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Account Manager</li>
           </ul>
         </div>
         <div class="pricing-cta"><a href="contact.html" class="btn btn-navy btn-magnetic" style="width:100%;justify-content:center">Get Started</a></div>
@@ -181,23 +175,18 @@
       <div class="pricing-card popular tilt-card reveal reveal-delay-3">
         <div class="pricing-badge">MOST POPULAR</div>
         <div class="pricing-body">
-          <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1rem">
-            <div class="card-icon card-icon-gold"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 00-2.91-.09z"/><path d="M12 15L9 18"/><path d="M15 4l1.61-.81A2 2 0 0119 5v14a2 2 0 01-2.39 1.96L15 20"/><path d="M3 9h9"/><path d="M3 14h9"/></svg></div>
-            <span class="badge badge-gold">Scaling Businesses</span>
-          </div>
-          <h3 class="font-heading" style="color:var(--navy);font-size:1.15rem">Growth Accelerator</h3>
-          <p style="color:var(--text-muted);font-size:.85rem;margin:.4rem 0 1.25rem">Scale with confidence</p>
+          <h3 class="font-heading card-title" style="font-size:1.15rem">Growth Accelerator</h3>
+          <p class="card-text" style="font-size:.85rem;margin:.4rem 0 1.25rem">Scale with confidence</p>
           <div style="border-bottom:1px solid var(--border);padding-bottom:1.25rem;margin-bottom:1.25rem">
-            <span class="price-amount">₹75,000</span><span class="price-period">/month</span>
-            <p style="font-size:.78rem;color:var(--text-muted);margin-top:.3rem">Save 10% with annual billing</p>
+            <span class="price-amount" style="color:var(--gold)">₹75,000</span><span class="price-period">/month</span>
           </div>
           <ul class="pricing-features">
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Everything in Digital Growth +</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Everything in Growth +</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Annual ITR Filing</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Quarterly TDS Returns</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>CRM Setup &amp; Integration</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>2 Process Automations</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>WhatsApp Business Marketing</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>WhatsApp Marketing</li>
           </ul>
         </div>
         <div class="pricing-cta"><a href="contact.html" class="btn btn-gold btn-magnetic" style="width:100%;justify-content:center">Get Started</a></div>
@@ -205,48 +194,57 @@
       <!-- Enterprise -->
       <div class="pricing-card tilt-card reveal reveal-delay-4">
         <div class="pricing-body">
-          <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:1rem">
-            <div class="card-icon card-icon-navy"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-            <span class="badge badge-navy">Large Enterprises</span>
-          </div>
-          <h3 class="font-heading" style="color:var(--navy);font-size:1.15rem">Enterprise Suite</h3>
-          <p style="color:var(--text-muted);font-size:.85rem;margin:.4rem 0 1.25rem">Transform your business</p>
+          <h3 class="font-heading card-title" style="font-size:1.15rem">Enterprise Suite</h3>
+          <p class="card-text" style="font-size:.85rem;margin:.4rem 0 1.25rem">Transform your business</p>
           <div style="border-bottom:1px solid var(--border);padding-bottom:1.25rem;margin-bottom:1.25rem">
-            <span class="price-amount" style="font-size:1.8rem">Custom</span><span class="price-period">Quote</span>
+            <span class="price-amount" style="font-size:1.8rem;color:var(--card-title)">Custom</span><span class="price-period">Quote</span>
           </div>
           <ul class="pricing-features">
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Everything in Growth Accelerator +</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Full Package +</li>
             <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>ERP Implementation</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Virtual CFO Services</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Cloud Migration &amp; Security</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Dedicated CA + IT Team</li>
-            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>24/7 Priority Support</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Virtual CFO</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Security Audit</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>Dedicated Team</li>
+            <li class="pricing-feature"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>24/7 Priority</li>
           </ul>
         </div>
         <div class="pricing-cta"><a href="contact.html" class="btn btn-navy" style="width:100%;justify-content:center">Request Quote</a></div>
       </div>
     </div>
-    <p class="text-center text-muted" style="margin-top:1.5rem;font-size:.85rem">All prices exclusive of GST (18%). Ad spend billed separately. Government fees additional.</p>
+    <p class="text-center" style="margin-top:1.5rem;font-size:.85rem">All prices exclusive of GST (18%). Ad spend billed separately. Government fees additional.</p>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="section" style="background:var(--bg-light)">
+<!-- PRICING PLANS -->
+<section class="section bg-dark" id="plans">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline">Process</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Get Started in 4 Simple Steps</h2><p class="section-subtitle">Our streamlined onboarding gets you up and running quickly</p></div>
-    <div class="grid-4">
-      <div class="process-step reveal reveal-delay-1"><div class="process-num">01</div><h4 class="font-heading" style="color:var(--navy);margin-bottom:.5rem">Choose Your Plan</h4><p style="color:var(--text-muted);font-size:.9rem">Select the package that best fits your business needs and growth stage.</p></div>
-      <div class="process-step reveal reveal-delay-2"><div class="process-num">02</div><h4 class="font-heading" style="color:var(--navy);margin-bottom:.5rem">Free Consultation</h4><p style="color:var(--text-muted);font-size:.9rem">Get a 30-minute call with our experts to customize your solution.</p></div>
-      <div class="process-step reveal reveal-delay-3"><div class="process-num">03</div><h4 class="font-heading" style="color:var(--navy);margin-bottom:.5rem">Onboarding</h4><p style="color:var(--text-muted);font-size:.9rem">We collect necessary documents and set up your accounts within days.</p></div>
-      <div class="process-step reveal reveal-delay-4"><div class="process-num">04</div><h4 class="font-heading" style="color:var(--navy);margin-bottom:.5rem">Execution</h4><p style="color:var(--text-muted);font-size:.9rem">Our team starts working on your compliance and digital growth.</p></div>
+    <div class="section-heading reveal">
+      <span class="overline">Insights</span>
+      <h2 class="section-title">Latest from Digital Next</h2>
+      <p class="section-subtitle">Expert perspectives on tax, technology, and the future of Indian business.</p>
+    </div>
+    <div class="grid-4 animate-stagger">
+      <div class="process-step reveal reveal-delay-1"><div class="process-num">01</div><h4 class="font-heading">Choose Your Plan</h4><p>Select the package that best fits your business needs and growth stage.</p></div>
+      <div class="process-step reveal reveal-delay-2"><div class="process-num">02</div><h4 class="font-heading">Free Consultation</h4><p>Get a 30-minute call with our experts to customize your solution.</p></div>
+      <div class="process-step reveal reveal-delay-3"><div class="process-num">03</div><h4 class="font-heading">Onboarding</h4><p>We collect necessary documents and set up your accounts within days.</p></div>
+      <div class="process-step reveal reveal-delay-4"><div class="process-num">04</div><h4 class="font-heading">Execution</h4><p>Our team starts working on your compliance and digital growth.</p></div>
     </div>
   </div>
 </section>
 
-<!-- COMPARISON TABLE -->
-<section class="section" style="background:#fff">
+<!-- COMPARISON -->
+<section class="section bg-light" id="compare">
   <div class="container">
-    <div class="section-heading reveal"><span class="overline">Comparison</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Compare All Features</h2><p class="section-subtitle">Detailed breakdown of what's included in each package</p></div>
+    <div class="section-heading reveal">
+      <span class="overline">Our Values</span>
+      <h2 class="section-title">What Drives Digital Next</h2>
+      <p class="section-subtitle">We believe in a future where technology and compliance move at the same speed.</p>
+    </div>
+      <!-- Package 1 -->
+      <div class="card reveal">
+        <!-- Content -->
+      </div>
+    </div>
     <div class="reveal tabs-wrapper">
       <div class="tabs-nav">
         <button class="tab-btn active" data-tab="compliance">Compliance Services</button>
@@ -256,48 +254,48 @@
       </div>
       <div data-tab-content="compliance" class="tab-content active">
         <div class="table-wrap"><table class="comparison-table">
-          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B;background:rgba(245,158,11,.05)">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
+          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
           <tbody>
-            <tr><td>Company/LLP Registration</td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>GST Registration</td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Monthly GST Filing</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>ITR Filing</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Virtual CFO</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Company/LLP Registration</td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>GST Registration</td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Monthly GST Filing</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>ITR Filing</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Virtual CFO</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
           </tbody>
         </table></div>
       </div>
       <div data-tab-content="digital" class="tab-content">
         <div class="table-wrap"><table class="comparison-table">
-          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B;background:rgba(245,158,11,.05)">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
+          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
           <tbody>
-            <tr><td>Website</td><td>Static (5 pages)</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)">Dynamic</td><td>Custom</td></tr>
-            <tr><td>SEO Services</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Google &amp; Meta Ads</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Social Media Mgmt</td><td>2 Platforms</td><td>3 Platforms</td><td style="background:rgba(245,158,11,.04)">4 Platforms</td><td>All Platforms</td></tr>
-            <tr><td>Content Marketing</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td>4 Posts/mo</td><td style="background:rgba(245,158,11,.04)">8 Posts/mo</td><td>Unlimited</td></tr>
+            <tr><td>Website</td><td>Static (5 pages)</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td>Dynamic</td><td>Custom</td></tr>
+            <tr><td>SEO Services</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Google &amp; Meta Ads</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Social Media Mgmt</td><td>2 Platforms</td><td>3 Platforms</td><td>4 Platforms</td><td>All Platforms</td></tr>
+            <tr><td>Content Marketing</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td>4 Posts/mo</td><td>8 Posts/mo</td><td>Unlimited</td></tr>
           </tbody>
         </table></div>
       </div>
       <div data-tab-content="tech" class="tab-content">
         <div class="table-wrap"><table class="comparison-table">
-          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B;background:rgba(245,158,11,.05)">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
+          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
           <tbody>
-            <tr><td>CRM Setup</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Process Automation</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)">2 Workflows</td><td>Unlimited</td></tr>
-            <tr><td>ERP Implementation</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>AI Dashboard</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Cloud Migration</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>CRM Setup</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Process Automation</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td>2 Workflows</td><td>Unlimited</td></tr>
+            <tr><td>ERP Implementation</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>AI Dashboard</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Cloud Migration</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
           </tbody>
         </table></div>
       </div>
       <div data-tab-content="support" class="tab-content">
         <div class="table-wrap"><table class="comparison-table">
-          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B;background:rgba(245,158,11,.05)">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
+          <thead><tr><th>Feature</th><th style="color:#10B981">Startup</th><th style="color:#2563EB">Growth</th><th style="color:#F59E0B">Accelerator</th><th style="color:#0D1B3E">Enterprise</th></tr></thead>
           <tbody>
-            <tr><td>Email Support</td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Dedicated Manager</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>Priority Support</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
-            <tr><td>24/7 Support</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td style="background:rgba(245,158,11,.04)"><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Email Support</td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Dedicated Manager</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>Priority Support</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
+            <tr><td>24/7 Support</td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-no" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></td><td><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></td></tr>
           </tbody>
         </table></div>
       </div>
@@ -305,33 +303,47 @@
   </div>
 </section>
 
-<!-- CTA BANNER -->
-<section class="section" style="background:var(--navy)">
-  <div class="container"><div class="reveal" style="background:rgba(255,255,255,.1);border-radius:20px;padding:2.5rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem">
-    <div style="display:flex;align-items:flex-start;gap:1rem">
-      <div style="width:52px;height:52px;background:rgba(245,158,11,.2);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-      <div><h3 class="font-heading" style="color:#fff;font-size:1.2rem;margin-bottom:.4rem">Not sure which plan fits your needs?</h3><p style="color:rgba(255,255,255,.7);font-size:.92rem">Get a free 30-minute consultation with our experts to find the perfect solution.</p></div>
+<!-- ======================== FINAL CTA (LOCKED DARK) ======================== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <h2 style="font-size:clamp(1.8rem,4vw,2.8rem)">Ready for Growth?</h2>
+      <p style="font-size:1.1rem;margin:1.5rem auto 2.5rem;max-width:600px">Get a customized compliance roadmap today and start your journey towards excellence.</p>
+      <div class="hero-btns">
+        <a href="contact.html" class="btn btn-gold btn-lg">Consult our Experts →</a>
+        <a href="tel:+918130035039" class="btn btn-outline btn-lg">Call Us Now</a>
+      </div>
     </div>
-    <a href="contact.html" class="btn btn-gold">📞 Book Free Call</a>
-  </div></div>
+  </div>
 </section>
 
 <!-- FAQ -->
-<section class="section" style="background:#fff">
+<section class="section" style="background:rgba(255,255,255,0.01)">
   <div class="container" style="max-width:800px">
-    <div class="section-heading reveal"><span class="overline">FAQ</span><h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-top:.5rem">Frequently Asked Questions</h2></div>
+    <div class="section-heading reveal">
+      <span class="overline">DNT Packages</span>
+      <h2 class="section-title" style="font-size:clamp(1.8rem,4vw,2.5rem);margin-top:.5rem">Value-Driven Compliance Bundles</h2>
+      <p class="section-subtitle">Simplified pricing for serious business founders. No hidden fees, just pure growth.</p>
+    </div>
     <div class="accordion reveal">
-      <div class="accordion-item"><button class="accordion-trigger">What is included in the one-time packages vs monthly retainers?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><div class="accordion-body-inner">One-time packages like Startup Launch Pack include setup services (registration, website, branding) done once. Monthly retainers include ongoing services like GST filing, SEO, ads management, and continuous support.</div></div></div>
-      <div class="accordion-item"><button class="accordion-trigger">Can I customize a package or combine services?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><div class="accordion-body-inner">Absolutely! Every business is unique. Contact us for a custom quote tailored to your specific requirements. We can mix and match services from different packages.</div></div></div>
-      <div class="accordion-item"><button class="accordion-trigger">Are there any hidden costs?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><div class="accordion-body-inner">No hidden costs. All prices are exclusive of GST (18%). For paid advertising packages, ad spend is billed separately based on actual consumption. Government fees for registrations are additional.</div></div></div>
-      <div class="accordion-item"><button class="accordion-trigger">Can I upgrade or downgrade my plan later?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><div class="accordion-body-inner">Yes, you can upgrade anytime. For downgrades, we allow changes at the end of your billing cycle with 30 days notice. We'll prorate any differences.</div></div></div>
-      <div class="accordion-item"><button class="accordion-trigger">How quickly can I get started?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button><div class="accordion-body"><div class="accordion-body-inner">After signing up, we schedule a free consultation within 24 hours. Most services begin within 3-5 business days after document collection.</div></div></div>
+      <div class="accordion-item" style="background:rgba(255,255,255,0.03);border:1px solid var(--glass-border);border-radius:12px;margin-bottom:1rem;overflow:hidden">
+        <button class="accordion-trigger" style="color:var(--white);padding:1.25rem 1.5rem">Can I customize a package or combine services?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" style="color:rgba(255,255,255,0.6);padding:0 1.5rem 1.25rem">Absolutely! Every business is unique. Contact us for a custom quote tailored to your specific requirements. We can mix and match services from different packages.</div>
+        </div>
+      </div>
+      <div class="accordion-item" style="background:rgba(255,255,255,0.03);border:1px solid var(--glass-border);border-radius:12px;margin-bottom:1rem;overflow:hidden">
+        <button class="accordion-trigger" style="color:var(--white);padding:1.25rem 1.5rem">Are there any hidden costs?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" style="color:rgba(255,255,255,0.6);padding:0 1.5rem 1.25rem">No hidden costs. All prices are exclusive of GST (18%). For paid advertising packages, ad spend is billed separately based on actual consumption. Government fees for registrations are additional.</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- TRUST BADGES -->
-<section class="section-sm" style="background:var(--bg-light);border-top:1px solid var(--border)">
+<section class="section-sm" style="border-top:1px solid var(--glass-border)">
   <div class="container"><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 3rem">
     <div style="display:flex;align-items:center;gap:.5rem;color:var(--text-muted);font-size:.9rem"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>40+ Happy Clients</div>
     <div style="display:flex;align-items:center;gap:.5rem;color:var(--text-muted);font-size:.9rem"><svg class="table-yes" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>CA-Reviewed Compliance</div>
@@ -345,34 +357,54 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo-icon">DN</div>
-        <div style="font-family:'Outfit',sans-serif;font-weight:600;font-size:1.1rem">Digital Next</div>
-        <div style="font-size:.75rem;opacity:.6;margin-bottom:1rem">Consultancy Pvt. Ltd.</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:1.3rem;margin-bottom:0.25rem;color:var(--text-primary)">Digital Next</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:500;font-size:0.85rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.5rem">Consultancy Pvt. Ltd.</div>
         <p class="footer-desc">Where Compliance Meets Digital Excellence. India's first CA + IT single platform for complete business growth.</p>
-        <a href="tel:+918130035039" class="footer-contact-item">+91 8130035039</a>
-        <a href="mailto:hello@dntconsultancy.in" class="footer-contact-item">hello@dntconsultancy.in</a>
+        <a href="tel:+918130035039" class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 8.81 19.79 19.79 0 011.61 2.18 2 2 0 013.6 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 7.91a16 16 0 006.18 6.18l.95-.95a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          +91 8130035039
+        </a>
+        <a href="mailto:hello@dntconsultancy.in" class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          hello@dntconsultancy.in
+        </a>
+        <div class="footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          New Delhi, India
+        </div>
       </div>
       <div>
-        <h4 class="footer-col-title gold">Compliance</h4>
+        <h4 class="footer-col-title gold">Compliance Services</h4>
         <ul class="footer-links">
           <li><a href="services/compliance.html#formation">Company Formation</a></li>
           <li><a href="services/compliance.html#gst">GST Registration</a></li>
           <li><a href="services/compliance.html#itr">ITR Filing</a></li>
-          <li><a href="services/compliance.html#roc">ROC Filings</a></li>
+          <li><a href="services/compliance.html#tds">TDS/TCS Returns</a></li>
+          <li><a href="services/compliance.html#roc">ROC/MCA Filings</a></li>
+          <li><a href="services/compliance.html#trademark">Trademark Registration</a></li>
+          <li><a href="services/compliance.html#iso">ISO Certifications</a></li>
+          <li><a href="services/compliance.html#cfo">Virtual CFO</a></li>
         </ul>
       </div>
       <div>
-        <h4 class="footer-col-title blue">Digital &amp; IT</h4>
+        <h4 class="footer-col-title blue">Digital &amp; IT Services</h4>
         <ul class="footer-links blue">
           <li><a href="services/digital-marketing.html#web">Website Development</a></li>
           <li><a href="services/digital-marketing.html#seo">SEO Services</a></li>
+          <li><a href="services/digital-marketing.html#ads">Google/Meta Ads</a></li>
+          <li><a href="services/digital-marketing.html#smm">Social Media Marketing</a></li>
+          <li><a href="services/digital-marketing.html#content">Content Marketing</a></li>
           <li><a href="services/technology.html#erp">ERP Implementation</a></li>
+          <li><a href="services/technology.html#crm">CRM Integration</a></li>
+          <li><a href="services/technology.html#automation">Process Automation</a></li>
         </ul>
       </div>
       <div>
         <h4 class="footer-col-title green">Company</h4>
         <ul class="footer-links green">
           <li><a href="about.html">About Us</a></li>
-          <li><a href="packages.html">Packages</a></li>
+          <li><a href="dashboard.html">Our Dashboard</a></li>
+          <li><a href="packages.html">Packages &amp; Pricing</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
@@ -384,7 +416,7 @@
         <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
         <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
         <a href="https://facebook.com" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
-        <a href="https://youtube.com" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg></a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" class="social-btn" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0D1B3E"/></svg></a>
       </div>
     </div>
   </div>

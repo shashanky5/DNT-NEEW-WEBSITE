@@ -78,6 +78,12 @@
         <a href="packages.html" class="nav-link" data-path="/packages.html">Packages</a>
         <a href="blog.html" class="nav-link" data-path="/blog.html">Blog</a>
         <a href="contact.html" class="nav-link" data-path="/contact.html">Contact</a>
+        
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="18.36" x2="5.64" y2="19.78"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
       </div>
 
       <a href="contact.html" class="nav-cta-btn">
@@ -116,7 +122,7 @@
     <div class="reveal">
       <a href="blog.html" style="color:var(--blue);font-weight:600;display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.5rem"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg> Back to Blog</a>
       <span class="overline">Compliance</span>
-      <h1 style="font-size:clamp(2rem,5vw,3.5rem);color:var(--navy);margin:1rem 0;line-height:1.2">GST Compliance 2026: Everything Indian SMEs Need to Know</h1>
+      <h1 class="section-title" style="font-size:clamp(2rem,5vw,3.5rem);margin:1rem 0;line-height:1.2">GST Compliance 2026: Everything Indian SMEs Need to Know</h1>
       <div style="display:flex;align-items:center;gap:1.5rem;color:var(--text-muted);font-size:.9rem;margin-bottom:2.5rem">
         <span>By <strong>DNT Editorial</strong></span>
         <span>•</span>
@@ -126,32 +132,38 @@
       </div>
       <img src="https://images.unsplash.com/photo-1772588627354-ca3617853217?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200" alt="GST Compliance" style="width:100%;border-radius:20px;margin-bottom:3rem;box-shadow:0 20px 50px rgba(0,0,0,.1)" />
       
-      <div class="blog-content reveal reveal-delay-1" style="color:var(--text-muted);line-height:1.8;font-size:1.1rem">
+      <div class="blog-content reveal reveal-delay-1 card-text" style="line-height:1.8;font-size:1.1rem">
         <p style="margin-bottom:1.5rem">As we enter the 2026 financial year, the Indian GST landscape continues to evolve with a strong focus on automation, transparency, and real-time reconciliation. For Small and Medium Enterprises (SMEs), staying compliant is no longer just about filing returns—it's about integrating your business processes with the GST ecosystem.</p>
         
-        <h2 style="color:var(--navy);font-family:'Playfair Display',serif;margin:2.5rem 0 1rem;font-size:1.8rem">Key Changes in GSTR-1 and GSTR-3B</h2>
+        <h2 class="card-title" style="margin:2.5rem 0 1rem;font-size:1.8rem">Key Changes in GSTR-1 and GSTR-3B</h2>
         <p style="margin-bottom:1.5rem">The GST Council has introduced several updates to the reporting structure. The most significant change is the mandatory HSN reporting for businesses with a turnover above ₹2 crores, even for B2C transactions. This move is aimed at curbing tax evasion and ensuring better commodity-wise tracking.</p>
         
-        <div style="background:var(--bg-light);padding:2rem;border-radius:16px;border-left:5px solid var(--gold);margin:2rem 0">
-          <p style="color:var(--navy);font-weight:600;margin-bottom:.5rem">Quick Tip:</p>
-          <p>Ensure your ERP or billing software is updated to handle 6-digit HSN codes for all invoices to avoid portal errors during filing.</p>
+        <div style="background:rgba(0,0,0,0.03);padding:2rem;border-radius:16px;border-left:5px solid var(--gold);margin:2rem 0;border-top:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border)">
+          <p class="card-title" style="font-weight:600;margin-bottom:.5rem">Quick Tip:</p>
+          <p class="card-text">Ensure your ERP or billing software is updated to handle 6-digit HSN codes for all invoices to avoid portal errors during filing.</p>
         </div>
 
-        <h2 style="color:var(--navy);font-family:'Playfair Display',serif;margin:2.5rem 0 1rem;font-size:1.8rem">The Rise of AI in Tax Audits</h2>
+        <h2 class="card-title" style="margin:2.5rem 0 1rem;font-size:1.8rem">The Rise of AI in Tax Audits</h2>
         <p style="margin-bottom:1.5rem">The GST department has significantly increased its use of AI-based data analytics to identify Input Tax Credit (ITC) mismatches. If your GSTR-2B doesn't align with your purchase register, you will likely receive automated notices (ASMT-10).</p>
         
-        <h2 style="color:var(--navy);font-family:'Playfair Display',serif;margin:2.5rem 0 1rem;font-size:1.8rem">Conclusion</h2>
+        <h2 class="card-title" style="margin:2.5rem 0 1rem;font-size:1.8rem">Conclusion</h2>
         <p style="margin-bottom:1.5rem">Compliance in 2026 is digital-first. Business owners who adopt technology and automated reconciliation will not only save time but also protect their business from heavy penalties and interest.</p>
       </div>
     </div>
   </div>
 </article>
 
-<section class="section" style="background:var(--navy)">
-  <div class="container text-center reveal">
-    <h2 class="section-title-white">Need help with your GST filing?</h2>
-    <p style="color:rgba(255,255,255,.7);margin:1rem 0 2rem">Our CA team handles end-to-end compliance for over 1000+ businesses.</p>
-    <a href="contact.html" class="btn btn-gold">Get a Free Consultation →</a>
+<!-- ======================== FINAL CTA (LOCKED DARK) ======================== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <h2 style="font-size:clamp(1.8rem,4vw,2.8rem)">Need help with your GST filing?</h2>
+      <p style="font-size:1.1rem;margin:1.5rem auto 2.5rem;max-width:600px">Our CA team handles end-to-end compliance for over 1000+ businesses.</p>
+      <div class="hero-btns">
+        <a href="contact.html" class="btn btn-gold btn-lg">Get Free Consultation →</a>
+        <a href="tel:+918130035039" class="btn btn-outline btn-lg">Call an Expert</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -160,8 +172,8 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo-icon">DN</div>
-        <div style="font-family:'Outfit',sans-serif;font-weight:600;font-size:1.1rem">Digital Next</div>
-        <div style="font-size:.75rem;opacity:.6;margin-bottom:1rem">Consultancy Pvt. Ltd.</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:700;font-size:1.3rem;margin-bottom:0.25rem;color:var(--text-primary)">Digital Next</div>
+        <div style="font-family:'Outfit',sans-serif;font-weight:500;font-size:0.85rem;color:var(--gold);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.5rem">Consultancy Pvt. Ltd.</div>
         <p class="footer-desc">Where Compliance Meets Digital Excellence. India's first CA + IT single platform for complete business growth.</p>
         <a href="tel:+918130035039" class="footer-contact-item">+91 8130035039</a>
         <a href="mailto:hello@dntconsultancy.in" class="footer-contact-item">hello@dntconsultancy.in</a>
